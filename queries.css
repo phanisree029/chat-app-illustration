@@ -1,0 +1,178 @@
+@media (min-width:80rem) {
+    html{
+        font-size: 16px;
+    }
+    body{
+        width: 100%;
+        height: 100vh;
+        margin: 0;
+
+    }
+    .chat-app{
+            max-width: 1200px;
+        display: flex;
+        justify-content:end;
+    }
+    .purple{
+        width:40rem;
+        height: 37rem;
+        border-radius: 0px 0px 15rem 11rem;
+    }
+    .light-purple{
+        width: 30rem;
+height: 30rem;
+        opacity: 10%;
+        position: relative;
+        left:11.8rem;
+        top:61.55rem;
+    }
+    .section-1{
+        margin-top: 4rem;
+        margin-left: -6rem;
+        width: 40%;
+        position:static;
+        height:30rem;
+        border-radius: 1.5rem;
+        padding-top: 5px;
+        padding-bottom: 1.5rem;
+    }
+    .mobile{
+        height:100%; 
+         border-radius: 1rem;
+
+    }
+    .rect{
+        width: 10%;
+        height: 0.7rem;
+        margin-left: 2.6rem;
+    }
+    .contact-name{
+        height: 3rem;
+     border-radius: 1rem 1rem 0.5rem 0.5rem;
+     grid-template-columns:0.2rem 2rem 7rem 1fr;
+     padding-top: 0.5rem;
+     padding-left: 0.5rem;
+     padding-bottom: 0.5rem;
+    }
+    .back{
+        padding-top: 12px;
+    font-size: 0.8rem; 
+}
+.avatar-img{
+    width:1.5rem;
+            margin-top: 0.5rem;
+    margin-left: 0.5rem;
+
+}
+.name{
+        margin-top: 0.6rem;
+margin-left: 3px;
+}
+.name h3{
+    font-size:10px ;
+}
+.name p{
+    font-size: 8px;
+}
+.settings{
+            margin-top: 0.6rem;
+                line-height: 4px;
+
+margin-right:2px ;
+    font-weight: 400;
+}
+.chat{
+    margin:1rem 0.5rem
+}
+.msg-1, .msg-2, .msg-5{
+        width: 70%;
+
+        font-size:0.5rem;
+    padding: 0.5rem;
+    padding-right: 0.5rem;
+        border-radius: 0.5rem 0.5rem 0.5rem 0.1rem;
+                margin-top: 0.5rem;
+
+
+}
+.msg-2{
+  padding-right:2px;
+}
+.images{
+        margin-top: 1rem;
+    gap: 0.5rem;
+
+}
+.images img{
+    width: 2rem;
+    height: auto;
+    border-radius: 0.5rem;
+}
+.msg-3, .msg-4{
+    width: 70%;
+font-size:0.5rem;
+    padding: 0.5rem;
+        border-radius: 0.5rem 0.5rem 0.1rem 0.5rem;
+        margin-top: 0.5rem;
+        padding-right: 5px;
+}.msg-4{
+    width:50%;
+}
+.msg-5{
+    padding: 0.3rem ;
+}
+.circle{
+    width: 0.5rem;
+    height: 0.5rem;
+    margin-top: 2px;
+}
+.msg-6,.msg-7{
+    width: 75%;
+    margin-top: 0.5rem;
+    padding: 0.5rem;
+        border-radius: 0.5rem 0.5rem 0.5rem 0.2rem;
+
+}
+.msg-6 h3, .msg-7 h3{
+    font-size: 0.7rem;
+}
+.msg-6 p, .msg-7 p{
+    font-size: 0.4rem;
+    margin-top: 2px;
+    margin-right: 1rem;
+}
+.msg-7 p{
+     margin-right: 1.7rem;
+}
+.msg-input{
+    padding: 0.3rem;
+    margin-top:0.5rem;
+    border-radius: 1.5rem;
+}
+.typing{
+    font-size: 0.5rem;
+}
+.submit{
+    padding-bottom: 1.5rem;
+    font-size: 1rem;
+    width: 1.3rem;
+    height:1rem;
+    border-radius: 50%;
+}
+.section-2{
+    width: 70%;
+     margin: 15rem -10rem 0rem 10rem;
+}
+.section-2 h1{
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: left;
+}
+.section-2 p{
+    margin-top: 1rem;
+    font-size: 1rem;
+    line-height: 1.5rem;
+     text-align: left;
+    }
+
+}

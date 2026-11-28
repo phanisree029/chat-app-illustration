@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 10px;
+    font-family: Rubik;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    margin:0;
+}
+.purple
+{
+background: linear-gradient(to bottom, hsl(264, 100%, 61%),hsl(293, 100%, 63%) );
+width: 20rem;
+height:60rem;
+border-radius:0px 0px 30rem 0px;
+}
+.light-purple{
+    width: 20rem;
+    height: 50rem;
+    background-color: hsl(289, 100%, 72%);
+    margin-left: auto;
+    opacity: 4%;
+    border-radius:30rem 1rem 0px 0px;
+margin-top: -50rem;
+}
+
+.section-1{
+    width: 80%;
+    background-color:white;
+    border: 1px solid grey;
+    margin: 2rem auto;
+    margin-top: -50rem;
+    border-radius: 4rem;
+    padding-top: 1rem;
+     position: relative;
+     z-index: 1;
+     padding-bottom: 2rem;
+}
+.mobile{
+    width: 90%;
+    margin: auto;
+     border-radius: 3rem;
+    background-color: hsl(270, 20%, 96%);
+    padding-bottom: 1px;
+} 
+.rect{
+    width:50%;
+    height:2rem;
+    margin-left:7rem;
+    background-color:white;
+    border-radius: 0 0 20px 20px;
+    position: absolute;
+}
+.contact-name{
+    width: 100%;
+    color: white;
+    margin-top: 0.5rem;
+    background: linear-gradient(to right, hsl(264, 100%, 61%),hsl(293, 100%, 63%) );
+    border-radius: 3rem 3rem 1rem 1rem;
+    padding:3rem 1rem 1rem 1rem ;
+    display: grid;
+    grid-template-columns:0.5rem 5rem 10rem 1fr;
+    gap:2px;
+}
+.back{
+    padding-top: 0.6rem;
+    font-size: 1.5rem;
+    margin-left: 2px;
+}
+.avatar-img{
+    width:3rem;
+    height: auto;
+    border: 2px solid white;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+    margin-left: 1.3rem;
+}
+
+.name h3{
+    font-weight: 500;
+}
+.name p{
+    font-weight: 300;
+}
+.settings{
+    text-align: end;
+    font-size: 1rem;
+    font-weight: 800;
+    line-height: 0.3rem;
+    margin-right: 1rem;
+    margin-top: 0.5rem;
+}
+.chat{
+    margin: 2rem 1rem;
+}
+.msg-1{
+    width:60%;
+    font-size: 1rem;
+    color: hsl(276, 55%, 52%);
+    background-color: hsl(267, 20%, 91%);
+    padding: 1rem;
+    padding-right: 2rem;
+    border-radius: 1rem 1rem 1rem 0.5rem;
+}
+.msg-2, .msg-5{
+    width:60%;
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: hsl(276, 55%, 52%);
+    background-color: hsl(267, 20%, 91%);
+    padding: 1rem;
+    border-radius: 1rem 1rem 1rem 0.5rem;
+}
+.images{
+    margin-top: 2rem;
+    display: flex;
+    gap: 2rem;
+    justify-content: end;
+}
+.images img{
+    width: 5rem;
+    height:auto;
+    border-radius: 1rem;
+}
+.msg-3, .msg-4{
+    width:60%;
+    margin-top: 1rem;
+    font-size: 1rem;
+    margin-left: auto;
+    color: hsl(270, 7%, 64%);
+    background-color: white;
+        padding: 1rem 1.6rem;
+            border-radius: 1.5rem 1.5rem 0.5rem 1.5rem;
+}
+.msg-4{
+    width:35%;
+    padding: 1rem;
+}
+.msg-5{
+    padding: 1rem 2.5rem 1rem 1rem ;
+}
+.circle{
+    width: 1.7rem;
+    height: 1.7rem;
+background-color: hsl(264, 100%, 61%);    
+border: 2px solid hsl(289, 100%, 72%);
+    border-radius: 50%;
+}
+
+.msg-6, .msg-7{
+        width:70%;
+    display: flex;
+    justify-content: space-between;
+     margin-top: 1rem;
+    color:hsl(210, 29%, 97%);
+    background: linear-gradient(to right, hsl(264, 100%, 61%),hsl(293, 100%, 63%) );
+    padding: 1.2rem;
+    border-radius: 1.2rem 1.2rem 1.2rem 0.5rem;
+}
+.msg-6 h3, .msg-7 h3{
+    font-size: 1.5rem;
+}
+.msg-6 p, .msg-7 p{
+    font-size: 1rem;
+    margin-top: 2px;
+    margin-right: 4rem;
+}
+.msg-7 p{
+     margin-right: 6rem;
+
+}
+.msg-input{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+padding: 1rem;
+         margin-top: 2rem;
+         border-radius: 5rem;
+         
+
+}
+.typing{
+    color: hsl(270, 7%, 64%);
+font-size: 1.2rem;
+margin-left:1rem;
+}
+.submit{
+color:hsl(210, 29%, 97%);
+text-align: center;
+font-size: 2rem;
+padding-top: 0.3rem;
+width: 3rem;
+height: 3rem;
+border-radius: 50%;
+background-color: hsl(271, 36%, 24%);
+}
+.section-2{
+    width: 80%;
+     margin: 0 auto;
+     margin-top: 5rem;
+}
+.section-2 h1{
+    font-size: 4rem;
+    font-weight: 600;
+    text-align: center;
+    color: hsl(271, 36%, 24%);
+}
+.section-2 p{
+    margin-top: 2rem;
+        font-size: 2rem;
+text-align: center;
+line-height: 3rem;
+    font-weight: 400;
+        color: hsl(270, 7%, 64%);
+}
+footer{
+    margin-top: 2rem;
+}
