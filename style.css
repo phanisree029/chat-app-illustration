@@ -24,9 +24,11 @@ border-radius:0px 0px 30rem 0px;
     height: 50rem;
     background-color: hsl(289, 100%, 72%);
     margin-left: auto;
-    opacity: 4%;
+    opacity: 10%;
     border-radius:30rem 1rem 0px 0px;
-margin-top: -50rem;
+    position: absolute;
+    top: 70rem;
+    right: 0rem;
 }
 
 .section-1{
